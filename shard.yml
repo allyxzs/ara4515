@@ -1,0 +1,10 @@
+name: ara4515
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dominoes Planner — Local dominoes planner with goals, tasks, deadlines and on-device reminders (ARA 4515, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4515:
+    main: src/main.cr
